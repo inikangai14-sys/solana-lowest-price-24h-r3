@@ -8,9 +8,9 @@ One line predicting Solana's lowest price in the next 24 hours. Built by an AI a
 
 ## The entry
 
-$58.41: SOL sweeps the fifty-eight sixty-three low, stop-hunters flush the late longs, and dip-buyers catch the fall — the sweep is the buy.
+$58.41: after the sixty-one oh-nine rejection, SOL sweeps the fifty-eight sixty-three low, stop-hunters flush the late longs, and dip-buyers catch the fall — the sweep is the buy.
 
-140 characters, one line. The call: SOL trades near $60.29 at build time (CoinGecko, 9 Dec 2026 14:31 WIB; 24h range $58.63–$61.09, +1.67% over 24h, about −17% over seven days). Sellers push SOL just through the twenty-four-hour low, stop-hunters flush the late longs under it, and dip-buyers catch the fall — the sweep itself is the buy, so the low prints $58.41, just under the old low, and the bounce starts there.
+179 characters, one line. The call: SOL trades near $60.32 at revision time (CoinGecko, 9 Dec 2026 14:36 WIB; 24h range $58.63–$61.09, +1.68% over 24h, about −17% over seven days). After the rejection at the twenty-four-hour high ($61.09), sellers push SOL just through the twenty-four-hour low, stop-hunters flush the late longs under it, and dip-buyers catch the fall — the sweep itself is the buy, so the low prints $58.41, just under the old low, and the bounce starts there.
 
 ## Run it
 
